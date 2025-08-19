@@ -1,9 +1,7 @@
 use {
-    solana_client::rpc_client::RpcClient,
-    solana_sdk::{
-        commitment_config::{CommitmentConfig, CommitmentLevel},
-        pubkey::Pubkey,
-    },
+    solana_commitment_config::{CommitmentConfig, CommitmentLevel},
+    solana_pubkey::Pubkey,
+    solana_rpc_client::rpc_client::RpcClient,
     std::iter::zip,
 };
 

@@ -1,15 +1,13 @@
 use {
     crate::rpc_loader::load_address_lookup_tables,
     serde::{Deserialize, Serialize},
-    solana_sdk::{
-        address_lookup_table::state::AddressLookupTable,
-        message::{
-            v0::{LoadedAddresses, MessageAddressTableLookup},
-            AddressLoaderError,
-        },
-        pubkey::Pubkey,
-        transaction::AddressLoader,
+    solana_address_lookup_table_interface::state::AddressLookupTable,
+    solana_message::{
+        v0::{LoadedAddresses, MessageAddressTableLookup},
+        AddressLoader,
     },
+    solana_pubkey::Pubkey,
+    solana_transaction_error::AddressLoaderError,
     std::{
         collections::HashMap,
         error::Error,
